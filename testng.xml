@@ -1,0 +1,16 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="BarOrderAppSuite">
+    <test name="AppTests">
+        <classes>
+            <class name="com.barorder.tests.LoginTest"/>
+            <class name="com.barorder.tests.InvalidLoginTest"/>
+            <class name="com.barorder.tests.RegistrationTest"/>
+            <class name="com.barorder.tests.NavigationTest"/>
+            <class name="com.barorder.tests.OrderTest"/>
+            <class name="com.barorder.tests.OrderHistoryTest"/>
+            <class name="com.barorder.tests.LogoutTest"/>
+        </classes>
+    </test>
+</suite>
